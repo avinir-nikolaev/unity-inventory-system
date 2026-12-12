@@ -2,6 +2,8 @@
 
 Fixed-slot inventory with per-item limits, deterministic stacking and all-or-nothing transfers.
 
+[![Core checks](https://github.com/megaaivantrack-commits/unity-inventory-system/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/unity-inventory-system/actions/workflows/checks.yml)
+
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
