@@ -1,4 +1,7 @@
-# Stack inventory
+<picture>
+  <source media="(max-width: 650px)" srcset="Docs~/cover-mobile.svg">
+  <img src="Docs~/cover.svg" width="100%" alt="Stack inventory">
+</picture>
 
 Fixed-slot inventory with per-item limits, deterministic stacking and all-or-nothing transfers.
 
