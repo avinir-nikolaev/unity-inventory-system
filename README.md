@@ -5,13 +5,13 @@
 
 Fixed-slot inventory with per-item limits, deterministic stacking and all-or-nothing transfers.
 
-[![Core checks](https://github.com/megaaivantrack-commits/unity-inventory-system/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/unity-inventory-system/actions/workflows/checks.yml)
+[![Core checks](https://github.com/avinir-nikolaev/unity-inventory-system/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/unity-inventory-system/actions/workflows/checks.yml)
 
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
 
-`https://github.com/megaaivantrack-commits/unity-inventory-system.git#v1.0.0`
+`https://github.com/avinir-nikolaev/unity-inventory-system.git#v1.0.0`
 
 ```csharp
 using Avinir.Inventory;
@@ -33,4 +33,4 @@ The catalog is copied at construction. Map ScriptableObject IDs to limits once w
 
 Run `dotnet run --project Checks~` with the .NET 10 SDK from a checkout. The [checks](Checks~/Program.cs) compile the same [source](Runtime/Inventory.cs) as the Unity assembly. Unity skips folders ending in `~`.
 
-[More Unity projects](https://github.com/megaaivantrack-commits)
+[More Unity projects](https://github.com/avinir-nikolaev)
