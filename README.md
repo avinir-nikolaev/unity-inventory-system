@@ -7,6 +7,12 @@ Fixed-slot inventory with per-item limits, deterministic stacking and all-or-not
 
 [![Core checks](https://github.com/avinir-nikolaev/unity-inventory-system/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/unity-inventory-system/actions/workflows/checks.yml)
 
+### Transfer three pears
+
+![Three pears move into the chest. The total stays at seven.](Docs~/motion.svg)
+
+Three pears move into the chest. The total stays at seven.
+
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
